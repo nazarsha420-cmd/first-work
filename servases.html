@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services Section</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+   <link rel="stylesheet" href="styl.css" /> 
+<style>
+ 
+
+    footer {
+      background-color: #1f1f1f;
+      color: #fff;
+      padding: 30px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .animated-div-wrapper {
+      width: 100%;
+      white-space: nowrap;
+      overflow: hidden;
+      box-sizing: border-box;
+      
+    }
+
+    .animated-div {
+      display: inline-block;
+      padding-left: 100%;
+      animation: marquee 15s linear infinite;
+      font-size: 28px;
+      color: #f5f5f5;
+       font-family:Elephant ;
+    }
+
+    @keyframes marquee {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    .footer-content {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .footer-links {
+      margin-top: 15px;
+    }
+
+    .footer-links a {
+      margin: 0 10px;
+      color: #aaa;
+      text-decoration: none;
+      font-size: 18px;
+      transition: color 0.3s;
+    }
+
+    .footer-links a:hover {
+      color: #fff;
+    }
+
+    .copyright {
+      margin-top: 20px;
+      font-size: 22px;
+      color: #666;
+    }
+
+    @media (max-width: 600px) {
+      .animated-div {
+        font-size: 16px;
+        color: #fff;
+      }
+    }
+
+  
+    .nave {
+     
+      background: linear-gradient(135deg, #2e4b81, #17418a);
+   padding: 6px;
+    height: 400px;
+    border: 2px solid grey;
+    border-radius: 20px;
+    width: 200px;
+    font-size: 35px;
+    font-family:Harlow Solid Italic ;
+    
+    }
+
+    .nave .logo {
+      color: white;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+   .nave ul {
+      list-style: none;
+     text-align: center;
+     padding-top: 20px;
+      gap: 15px;
+    }
+  
+    .nave ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 26px;
+      transition: color 0.3s ease;
+    }
+
+    .nave ul li a:hover {
+      color: #077cf9;
+    }
+    
+    footer {
+      background-color: #111;
+      color: white;
+      padding: 20px 0;
+      width: 100%;
+
+    }
+
+    .footer-text {
+      display: inline-block;
+      white-space: nowrap;
+      animation: scroll-left 10s linear infinite;
+      font-size: 16px;
+      padding-left: 100%;
+    }
+
+    @keyframes scroll-left {
+      0% {
+        transform: translateX(0%);
+      }
+      100% {
+        transform: translateX(-100%);
+      }
+    }
+
+</style>
+</head>
+<body style="   background: linear-gradient(135deg, #1e3c72, #2a5298);" class="servases">
+  
+  
+  <nav class="nave">
+
+    <ul>
+      <li><a href="index.html">Home</a></li><br>
+      <li><a href="about.html">About</a></li><br>
+       <li><a href="contect.html">Contect</a></li><br>
+        <li><a href="servases.html">Servases</a></li>
+     
+    </ul>
+  </nav>
+ 
+  <section class="services-section">
+    <h2 style="color: aliceblue;" class="section-title">Our Services</h2>
+    <div class="services-container">
+      <div class="service-card">
+        <div class="icon">🚀</div>
+        <h3>Web Design</h3>
+        <p>I  can wed Desigin for you<b>
+            <img class="img" src="web.webp" alt="">
+        </b></p>
+      </div>
+      <div class="service-card">
+        <div class="icon">📱</div>
+        <h3></h3>
+        <p>I can fix some manige of mobile.</p>
+        <img class="img" src="mobail.webp" alt="">
+      </div>
+      <div class="service-card">
+        <div class="icon">🎨</div>
+        <h3>pending </h3>
+        <p>Ican dray very graed picyure of you.</p>
+        <img class="img" src="drawing.jpg" alt="">
+      </div>
+
+
+        <div class="service-card">
+           <br>
+          <h3>Teaching </h3>
+          <br>
+          <br>
+          <p>I can teaching English Languge and play instroment </p>
+          <br>
+       
+        <div class="icon"><img class="img" src="teaching.jpg" alt=""></div>
+        
+         </div> 
+    </div>
+  </section>
+  
+
+  <footer>  
+   <a  style="font-size: 40px; color: rgb(0, 123, 255);" href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+      <a  style="font-size: 40px; color: rgb(255, 0, 208);" href="https://www.instagram.com/"><i class="fa-brands fa-square-instagram"></i></a> 
+      <a  style="font-size: 40px; color: rgb(255, 0, 0);" href="https://www.youtube.com/"><i class="fa-brands fa-youtube"></i></a> 
+      <a  style="font-size: 40px; color: rgb(0, 81, 255);" href="https://www.twitterk.com/"><i class="fa-brands fa-twitter"></i></a> 
+      <a  style="font-size: 40px; color: rgb(0, 255, 170);" href=https://www.dribbble.com/"><i class="fa-brands fa-dribbble"></i></a> 
+
+    <div >🌟 Thanks for visiting! Stay awesome. 🌟</div>
+      <h3 style=>
+    <h1>Welcome to My Website</h1>
+    
+   </h3>
+
+  </footer>
+</body>
+</html>
